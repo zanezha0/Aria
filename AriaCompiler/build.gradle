@@ -15,4 +15,4 @@ dependencies {
   implementation project(':AriaAnnotations')
 }
 
-apply from: 'bintray-release.gradle'
+//apply from: 'bintray-release.gradle'

@@ -32,4 +32,4 @@ dependencies {
   implementation project(path: ':PublicComponent')
 }
 
-apply from: 'bintray-release.gradle'
+//apply from: 'bintray-release.gradle'

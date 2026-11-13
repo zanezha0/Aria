@@ -693,6 +693,9 @@ public class FileUtil {
 
   public static boolean canWrite(String dirPath) {
     File dir = new File(dirPath);
+    if (!dir.exists() && !dir.mkdirs()) {
+      return false;
+    }
     if (dir.canWrite()) {
       return true;
     }
